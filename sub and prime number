@@ -1,0 +1,23 @@
+#calculation_of_Substraction
+
+a=int(input("Enter a number:"))
+b=int(input("Enter a number:"))
+if a>b:
+    print("Result=",a-b)
+else:
+    print("Result=",b-a)
+
+
+#finding_prime_num
+
+sum=0
+for num in range(2,101):
+    prime=True 
+    for i in range(2,num):
+      if num%i==0:
+       prime=False
+       break
+    if prime:
+       print(num)
+       sum+=num
+print("sum of the prime=", sum)
